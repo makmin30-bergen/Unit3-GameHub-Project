@@ -6,12 +6,12 @@
 body {
   margin: 0;
   font-family: system-ui, "Segoe UI", Arial, sans-serif;
-  line-height: 1.6;
+  line-height: 1.6; /* space in-between text */
   color: #1f2933;
 }
 
 img {
-  max-width: 100%;
+  max-width: 100%; 
   display: block;
 }
 
