@@ -20,12 +20,13 @@ body {
   background-color: var(--paper);
   margin: 0;
   font-family: monospace, sans-serif;
+  color: var(--text);
 }
 
 header, main {
   margin: 0 auto;
   max-width: 920px;
-  padding: 20px;
+  padding: 0 20px;
 }
 
 
@@ -87,7 +88,7 @@ header, main {
    accent outline. Test using Tab. */
 
 .workshop {
-  transition: transform 0.2s;
+  transition: transform 0.2s ease;
 }
 
 .workshop:hover {
